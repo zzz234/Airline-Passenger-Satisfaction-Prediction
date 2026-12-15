@@ -4,13 +4,13 @@ Predicting airline passenger satisfaction using machine learning classification 
 
 A machine learning classification project that predicts airline passenger satisfaction using passenger characteristics, travel information, and service-related features.
 
-##Overview
+## Overview
 
 Customer satisfaction is an important indicator of service quality in the airline industry. This project explores whether passenger satisfaction can be predicted using demographic, travel, flight, and service-related attributes.
 
 Multiple machine learning classification algorithms were developed and evaluated to compare their predictive performance and identify a suitable model for distinguishing between **satisfied** and **neutral or dissatisfied** passengers.
 
-##Objective
+## Objective
 
 The objective of this project is to build a classification model that predicts passenger satisfaction based on available passenger and flight-related features.
 
@@ -19,7 +19,7 @@ The target variable contains two classes:
 * **Satisfied**
 * **Neutral or Dissatisfied**
 
-##Dataset
+## Dataset
 
 The dataset contains passenger and flight-related information, including:
 
@@ -39,7 +39,7 @@ The dataset was divided into training and testing sets using a **70/30 stratifie
 
 > The original dataset is not included in this repository.
 
-##Data Preprocessing
+## Data Preprocessing
 
 Several preprocessing steps were performed before model training:
 
@@ -53,7 +53,7 @@ Several preprocessing steps were performed before model training:
 * Separated predictor variables from the target variable
 * Created stratified training and testing datasets
 
-##Machine Learning Models
+## Machine Learning Models
 
 Multiple classification algorithms were explored and compared:
 
@@ -66,7 +66,7 @@ Multiple classification algorithms were explored and compared:
 
 The models were evaluated to compare their ability to correctly classify passenger satisfaction.
 
-##Model Evaluation
+## Model Evaluation
 
 Model performance was assessed using several classification metrics:
 
@@ -79,7 +79,7 @@ Model performance was assessed using several classification metrics:
 
 Using multiple evaluation metrics provides a more comprehensive understanding of model performance than relying on accuracy alone.
 
-##Results
+## Results
 
 The models achieved different levels of predictive performance on the test dataset.
 
@@ -97,7 +97,7 @@ The models achieved different levels of predictive performance on the test datas
 
 Feature importance was subsequently used to identify influential predictors and refine the feature set. The resulting Random Forest model achieved approximately **95% test accuracy**.
 
-##Key Insights
+## Key Insights
 
 Random Forest feature importance indicated that several service-related factors were particularly influential in predicting passenger satisfaction.
 
@@ -113,7 +113,7 @@ Important features included:
 
 These results suggest that both the digital travel experience and onboard service quality are important indicators of overall passenger satisfaction.
 
-##Technologies
+## Technologies
 
 * **Python**
 * **Pandas** — data manipulation and preprocessing
@@ -123,7 +123,7 @@ These results suggest that both the digital travel experience and onboard servic
 * **Seaborn** — statistical visualisation
 * **Jupyter Notebook / Google Colab** — development environment
 
-##Repository Structure
+## Repository Structure
 
 ```text
 airline-passenger-satisfaction-prediction/
@@ -135,7 +135,7 @@ airline-passenger-satisfaction-prediction/
 
 The Jupyter Notebook contains the complete workflow, including data preprocessing, exploratory analysis, model development, model comparison, evaluation, feature importance analysis, and final prediction.
 
-##Skills Demonstrated
+## Skills Demonstrated
 
 This project demonstrates practical experience in:
 
@@ -150,7 +150,7 @@ This project demonstrates practical experience in:
 * Data visualisation
 * Python-based data analytics
 
-##Future Improvements
+## Future Improvements
 
 Potential improvements to the project include:
 
